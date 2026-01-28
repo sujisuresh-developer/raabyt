@@ -1,0 +1,7 @@
+.hero-grid {
+  background-color: black;
+  background-image:
+    linear-gradient(to right, #2B2142 2px, transparent 2px),
+    linear-gradient(to bottom, #2B2142 2px, transparent 2px);
+  background-size: 80px 80px;
+}
